@@ -1,0 +1,11 @@
+{
+  "name": "Sala Cheia",
+  "short_name": "Sala Cheia",
+  "description": "Jogos de festa para 3 a 20 pessoas. O celular é o controle.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#2530e8",
+  "theme_color": "#2530e8",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
