@@ -1,0 +1,102 @@
+/* Controle no celular */
+.topo-cel{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.9rem 1.1rem;padding-top:max(.9rem,env(safe-area-inset-top))}
+.cel{max-width:30rem;margin:0 auto;padding:.5rem 1.1rem calc(2.5rem + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:1.1rem}
+.cel h1{font-size:2.2rem;font-weight:800;letter-spacing:-.02em;line-height:1.05}
+.cel h2{font-size:1.4rem;font-weight:800;line-height:1.15;letter-spacing:-.01em}
+#entrar{display:flex;flex-direction:column;gap:1.1rem}
+.codigo.mini .letra{font-size:2.4rem}
+.regras{font-size:1.1rem}
+.grande{font-size:1.7rem;font-weight:800;line-height:1.15;letter-spacing:-.01em}
+
+/* lobby */
+.eu{display:inline-flex;align-items:center;gap:.6rem;align-self:flex-start;background:var(--painel);border-radius:3rem;padding:.3rem 1rem .3rem .3rem;font-weight:600}
+#sala{display:flex;flex-direction:column;gap:1.1rem;min-height:calc(100svh - 5.5rem)}
+#jogo{display:flex;flex-direction:column;gap:1rem}
+#jogo p{margin:0}
+#encerrar{margin-top:auto;align-self:center;min-height:2.6rem;box-shadow:none;border:0;background:transparent;opacity:.85;text-decoration:underline;text-underline-offset:.25em}
+#lobby{display:flex;flex-direction:column;gap:1.1rem}
+.lobby-topo{order:0}#dica{order:1}#lider-opcoes{order:2}#jogos{order:3}.lista{order:4}#sair{order:5;align-self:center}
+.lobby-topo{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.lobby-topo .chip .ico{width:1.1em;height:1.1em}
+.lista{display:flex;flex-direction:column;gap:.4rem}
+.lista li{display:flex;align-items:center;gap:.7rem;background:var(--painel);border-radius:var(--r-m);padding:.4rem .6rem}
+.lista li.off{opacity:.5}
+.lista .btn.mini{background:transparent;color:var(--papel);opacity:.8;box-shadow:inset 0 0 0 1.5px var(--linha)}
+.lista .nome{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.opcoes{display:flex;flex-direction:column;gap:.6rem}
+.jogo-btn{display:flex;align-items:center;gap:.9rem;width:100%;text-align:left;background:var(--papel);color:var(--tinta);border:0;border-radius:var(--r-m);padding:.7rem;cursor:pointer;box-shadow:0 .2rem 0 var(--calco)}
+.jogo-btn:active{transform:translateY(.15rem);box-shadow:0 .05rem 0 var(--calco)}
+.jogo-btn:disabled{opacity:.55;box-shadow:none;cursor:not-allowed}
+.jogo-btn .jogo-icone{width:3rem;height:3rem;box-shadow:none}
+.jogo-btn .txt{display:flex;flex-direction:column;gap:.1rem}
+.jogo-btn strong{font-size:1.1rem}
+.jogo-btn small{font-size:.9rem;font-weight:500;opacity:.8;line-height:1.3}
+
+/* telas de jogo */
+.intro{display:flex;flex-direction:column;gap:1rem;padding-top:1rem}
+.intro .dica{font-weight:700;color:var(--manteiga);opacity:1}
+.voto,.altb{min-height:3.4rem;border:0;border-radius:var(--r-m);font-size:1.1rem;font-weight:800;text-align:left;padding:.55rem 1rem;cursor:pointer;color:var(--tinta);box-shadow:0 .2rem 0 var(--calco)}
+.voto{background:var(--papel);border-left:.9rem solid var(--c)}
+.voto[aria-pressed="true"]{background:var(--manteiga);outline:.2rem solid var(--papel)}
+.voto:active,.altb:active{transform:translateY(.15rem);box-shadow:0 .05rem 0 var(--calco)}
+.altb{--c:var(--papel);background:var(--c);display:flex;align-items:center;gap:.8rem;min-height:4rem}
+.alt-0{--c:#ff6ab8}.alt-1{--c:#ffe14d}.alt-2{--c:#4de1ff}.alt-3{--c:#7cf5a8}
+.altb[aria-pressed="true"]{outline:.25rem solid var(--papel);outline-offset:.1rem}
+.altb:disabled:not([aria-pressed="true"]){opacity:.4;box-shadow:none}
+.letra-alt{display:inline-grid;place-items:center;min-width:1.8em;height:1.8em;border-radius:.5em;background:var(--tinta);color:var(--papel);font-size:.85em}
+.papel-box{border-radius:var(--r-m);padding:.9rem 1.1rem;font-weight:800;font-size:1.15rem;background:var(--papel);color:var(--tinta);display:flex;flex-direction:column;gap:.2rem}
+.papel-box.imp{background:var(--rosa)}
+.papel-box b{font-size:1.7em;line-height:1.1}
+.papel-box .dica{font-weight:600;font-size:.95rem}
+.dica-letras{display:flex;flex-wrap:wrap;gap:.3em;font-size:2rem;font-weight:800;line-height:1}
+.dica-letras i{display:block;width:.8em;height:.14em;margin-top:.8em;background:currentColor;border-radius:.1em}
+.dica-letras .esp{width:.6em}
+.prancheta{width:100%;aspect-ratio:4/3;background:#fff;border-radius:var(--r-m);touch-action:none}
+.paleta{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.cor{width:2.7rem;height:2.7rem;border-radius:50%;border:2px solid var(--papel);background:var(--c);cursor:pointer}
+.cor[aria-pressed="true"]{outline:.25rem solid var(--manteiga);outline-offset:.1rem}
+.puxar{width:100%;height:min(52vh,22rem);border:0;border-radius:var(--r-l);background:var(--c);color:var(--tinta);font-size:2.8rem;font-weight:800;letter-spacing:-.01em;box-shadow:0 .4rem 0 var(--calco);touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.puxar:active{transform:translateY(.25rem);box-shadow:0 .15rem 0 var(--calco)}
+.stick{width:min(80vw,18rem);aspect-ratio:1;margin:1rem auto;border-radius:50%;background:var(--painel);border:3px solid var(--papel);display:grid;place-items:center;touch-action:none;user-select:none;-webkit-user-select:none}
+.knob{width:38%;aspect-ratio:1;border-radius:50%;background:var(--manteiga);border:.3rem solid var(--tinta);pointer-events:none}
+
+/* escolha do boneco, opções do líder, controles de jogo */
+.avatares{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:.6rem}
+.avatares legend{font-weight:700;padding:0;margin-bottom:.5rem}
+.grade-avatares{display:grid;grid-template-columns:repeat(5,1fr);gap:.5rem}
+.av-op{position:relative;border:3px solid transparent;border-radius:50%;padding:0;background:transparent;cursor:pointer;aspect-ratio:1}
+.av-op .avatar{width:100%;height:100%;display:block}
+.av-op[aria-checked="true"]{border-color:var(--manteiga);box-shadow:0 0 0 3px rgba(255,225,77,.35)}
+.av-op:disabled{opacity:.28;cursor:not-allowed}
+.avatares .btn{align-self:flex-start}
+.eu .avatar{width:2.4rem;height:2.4rem}
+.lider-opcoes{display:flex;flex-direction:column;gap:.8rem;background:var(--painel);border-radius:var(--r-m);padding:.9rem}
+.lista .chip{font-size:.75rem;padding:.05rem .5rem}
+.controles-jogo{display:flex;flex-wrap:wrap;gap:.5rem}
+.pausa-aviso{background:var(--manteiga);color:var(--tinta);font-weight:800;text-align:center;border-radius:var(--r-m);padding:.6rem}
+
+
+.lider-opcoes .segmentado button{padding:.4rem .55rem;font-size:.85rem}
+
+/* joystick + botões */
+.pad-info{display:flex;justify-content:space-between;align-items:center;gap:1rem;font-weight:800;font-size:1.15rem}
+.pad-info .time-chip{background:var(--c);color:var(--tinta);border-radius:var(--r-m);padding:.2rem .9rem}
+.pad{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.4rem 0}
+.pad .stick{width:min(50vw,13.5rem);margin:0;flex:none}
+.botoes{display:flex;flex-direction:column;align-items:center;gap:.7rem}
+.bt{width:6.4rem;height:6.4rem;border:0;border-radius:50%;background:var(--c);color:var(--tinta);font-weight:800;font-size:1.05rem;line-height:1.15;box-shadow:0 .3rem 0 var(--calco);touch-action:none;user-select:none;-webkit-user-select:none;cursor:pointer;padding:.3rem}
+.bt.peq{width:4.6rem;height:4.6rem;font-size:.82rem}
+.bt.on{transform:translateY(.22rem);box-shadow:0 .08rem 0 var(--calco)}
+.bt:disabled{opacity:.4;box-shadow:none}
+@media (orientation:landscape) and (max-height:560px){
+  .cel{max-width:none}
+  .pad .stick{width:min(55vh,14rem)}
+  .botoes{flex-direction:row}
+}
+/* golfe: mira em cone */
+.golfe-status{display:flex;justify-content:space-between;gap:1rem;font-size:1.05rem}
+.mira-cv{width:100%;max-width:24rem;align-self:center;aspect-ratio:1;border-radius:50%;background:var(--painel);border:3px dashed var(--linha);touch-action:none;user-select:none;-webkit-user-select:none}
+.mira-cv.inativa{opacity:.35}
+.forca{height:.7rem;background:rgba(255,255,255,.22);border-radius:1rem;overflow:hidden}
+.forca i{display:block;height:100%;background:var(--manteiga);transform-origin:left;transform:scaleX(0)}
+.ajustes-cel{display:flex;flex-direction:column;gap:.8rem}

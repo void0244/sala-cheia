@@ -1,0 +1,100 @@
+/* Sala Cheia: sistema de design (tokens e componentes compartilhados) */
+@font-face{font-family:"Bricolage";src:url(/fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{
+  --cobalto:#2530e8; --fundo-2:#1a22b8; --tinta:#101236; --manteiga:#ffe14d; --papel:#fff;
+  --rosa:#ff6ab8; --ciano:#4de1ff; --menta:#7cf5a8; --laranja:#ff9a3d; --lilas:#b79bff;
+  --painel:rgba(255,255,255,.1); --linha:rgba(255,255,255,.24); --calco:rgba(16,18,54,.5);
+  --r-s:.5rem; --r-m:.875rem; --r-l:1.5rem;
+  --fonte:"Bricolage",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --pad:clamp(1rem,4vw,3rem);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;min-height:100svh;background:var(--cobalto);transition:background-color .8s;color:var(--papel);font-family:var(--fonte);font-size:1rem;font-weight:500;line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--manteiga);outline-offset:3px;border-radius:.25rem}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ico{width:1.25em;height:1.25em;flex:none}
+
+/* marca */
+.marca{display:inline-flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;letter-spacing:-.01em;text-decoration:none}
+.marca .ico{width:1.9rem;height:1.9rem;color:var(--papel)}
+.logo-grande{width:5rem;height:5rem}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:3rem;padding:0 1.4rem;border:0;border-radius:var(--r-m);background:var(--manteiga);color:var(--tinta);font-weight:800;font-size:1.05rem;text-decoration:none;cursor:pointer;box-shadow:0 .2rem 0 var(--calco);transition:transform .08s,box-shadow .08s,opacity .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 .3rem 0 var(--calco)}
+.btn:active{transform:translateY(.15rem);box-shadow:0 .05rem 0 var(--calco)}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none}
+.btn.lg{min-height:3.6rem;padding:0 1.9rem;font-size:1.2rem}
+.btn.sec{background:transparent;color:var(--papel);box-shadow:inset 0 0 0 2px var(--papel)}
+.btn.sec:hover{background:rgba(255,255,255,.12)}
+.btn.ghost{background:transparent;color:var(--papel);box-shadow:none;padding:0 .9rem}
+.btn.ghost:hover{background:var(--painel);transform:none}
+.btn.mini{min-height:2.25rem;padding:0 .9rem;font-size:.9rem;border-radius:var(--r-s)}
+.btn.escuro{background:var(--tinta);color:var(--papel);box-shadow:none}
+.iconbtn{display:inline-grid;place-items:center;width:2.75rem;height:2.75rem;border:0;border-radius:50%;background:var(--painel);color:var(--papel);cursor:pointer;transition:background .15s}
+.iconbtn:hover{background:rgba(255,255,255,.2)}
+.iconbtn .ico{width:1.3rem;height:1.3rem}
+
+/* peças pequenas */
+.chip{display:inline-flex;align-items:center;gap:.4rem;padding:.2rem .75rem;border-radius:2rem;background:var(--painel);font-weight:700;font-size:.9rem}
+.chip.claro{background:var(--papel);color:var(--tinta)}
+.chip.ouro{background:var(--manteiga);color:var(--tinta)}
+.vip{background:var(--manteiga);color:var(--tinta);border-radius:.3rem;padding:0 .4rem;font-size:.7rem;font-weight:800;letter-spacing:.04em}
+.avatar{display:inline-block;width:2rem;height:2rem;border-radius:50%;overflow:hidden;flex:none;background:var(--painel)}
+.avatar svg{display:block;width:100%;height:100%}
+.erro{background:var(--rosa);color:var(--tinta);padding:.75rem 1rem;border-radius:var(--r-m);font-weight:700}
+.dica{opacity:.85}
+.campo{display:flex;flex-direction:column;gap:.4rem;font-weight:700}
+.campo input,.area{height:3.5rem;border:0;border-radius:var(--r-m);padding:0 1rem;background:var(--papel);color:var(--tinta);font-size:1.15rem;font-weight:600}
+.campo input::placeholder{color:rgba(16,18,54,.45);font-weight:500}
+.campo input.cod{text-transform:uppercase;letter-spacing:.3em;text-align:center;font-size:1.6rem;font-weight:800}
+.area{height:auto;padding:.8rem 1rem;resize:none}
+
+/* barra de tempo */
+.barra{height:.55rem;background:rgba(255,255,255,.22);border-radius:1rem;overflow:hidden}
+.barra i{display:block;height:100%;background:var(--manteiga);border-radius:1rem;transform-origin:left;transform:scaleX(var(--r));animation:esvazia var(--d) linear forwards}
+@keyframes esvazia{to{transform:scaleX(0)}}
+
+/* código da sala em peças */
+.codigo{display:flex;gap:clamp(.35rem,1vw,.8rem)}
+.letra{background:var(--manteiga);color:var(--tinta);font-weight:800;font-size:clamp(3.2rem,12vw,9rem);line-height:1;padding:.1em .14em;border-radius:.12em;box-shadow:0 .05em 0 var(--calco);min-width:.82em;text-align:center}
+.letra:nth-child(odd){transform:rotate(-2deg)}
+.letra:nth-child(even){transform:rotate(1.5deg)}
+
+/* avisos */
+.banner{position:sticky;top:0;z-index:20;background:var(--tinta);color:var(--papel);padding:.5rem 1rem;text-align:center;font-weight:700;font-size:.95rem}
+.toast{position:fixed;left:50%;bottom:1.25rem;transform:translate(-50%,2rem);opacity:0;pointer-events:none;background:var(--tinta);color:var(--papel);padding:.75rem 1.1rem;border-radius:var(--r-m);font-weight:700;box-shadow:0 .5rem 1.5rem rgba(0,0,0,.35);transition:transform .25s,opacity .25s;z-index:50;max-width:min(90vw,26rem);text-align:center}
+.toast.on{transform:translate(-50%,0);opacity:1}
+
+/* página vazia (404) */
+.centro{display:grid;place-items:center;padding:var(--pad)}
+.vazio{display:flex;flex-direction:column;align-items:center;gap:1rem;text-align:center;max-width:28rem}
+.vazio h1{font-size:2rem;font-weight:800;line-height:1.1}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ícone colorido de jogo */
+.jogo-icone{display:grid;place-items:center;width:3.4rem;height:3.4rem;border-radius:var(--r-m);background:var(--c);color:var(--tinta);flex:none;box-shadow:0 .2rem 0 var(--calco)}
+.jogo-icone .ico{width:1.7rem;height:1.7rem}
+
+/* modo noite (Lobisomem) */
+body.noite{background:#0a0c2e}
+body.noite .barra i{background:var(--lilas)}
+
+/* opções do líder: segmentado e passo +/- */
+.opcao{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem .8rem;font-weight:700}
+.segmentado{display:inline-flex;flex-wrap:wrap;gap:.25rem;background:var(--painel);border-radius:var(--r-m);padding:.25rem}
+.segmentado button{border:0;background:transparent;color:var(--papel);font-weight:700;font-size:.9rem;padding:.4rem .75rem;border-radius:var(--r-s);cursor:pointer}
+.segmentado button[aria-checked="true"]{background:var(--papel);color:var(--tinta)}
+.stepper{display:inline-flex;align-items:center;gap:.2rem;background:var(--painel);border-radius:var(--r-m);padding:.25rem}
+.stepper button{width:2.4rem;height:2.4rem;border:0;border-radius:var(--r-s);background:transparent;color:var(--papel);font-size:1.4rem;font-weight:800;cursor:pointer}
+.stepper button:hover{background:rgba(255,255,255,.15)}
+.stepper b{min-width:2rem;text-align:center;font-size:1.1rem}
+.pausado .barra i{animation-play-state:paused}
+.segmentado button{min-width:2.4rem}

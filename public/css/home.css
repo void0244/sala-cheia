@@ -1,0 +1,75 @@
+.topo{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem var(--pad);max-width:78rem;margin:0 auto}
+.topo nav{display:flex;align-items:center;gap:.4rem}
+.topo nav a:not(.btn){padding:.5rem .8rem;border-radius:var(--r-s);text-decoration:none;font-weight:700}
+.topo nav a:not(.btn):hover{background:var(--painel)}
+.bloco{max-width:78rem;margin:0 auto;padding:clamp(2.5rem,7vw,5.5rem) var(--pad)}
+.bloco h2{font-size:clamp(1.7rem,3.4vw,2.6rem);font-weight:800;line-height:1.1;letter-spacing:-.02em;margin-bottom:.6rem}
+.bloco .sub{max-width:46ch;opacity:.9;margin-bottom:2rem;font-size:1.1rem}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(2rem,5vw,4rem);align-items:center;padding-top:clamp(1rem,4vw,3rem)}
+.hero h1{font-size:clamp(2.5rem,6.2vw,5rem);font-weight:800;line-height:1;letter-spacing:-.03em;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--manteiga)}
+.lead{font-size:clamp(1.1rem,1.8vw,1.35rem);max-width:34rem;margin:1.4rem 0 2rem;opacity:.94}
+.hero-acoes{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+.entrar-inline{display:flex;gap:.5rem}
+.entrar-inline input{width:8.5rem;height:3.6rem;border:0;border-radius:var(--r-m);padding:0 .5rem;background:var(--papel);color:var(--tinta);font-weight:800;font-size:1.3rem;letter-spacing:.3em;text-align:center;text-transform:uppercase}
+.entrar-inline input::placeholder{letter-spacing:.05em;font-size:1rem;font-weight:600;color:rgba(16,18,54,.45);text-transform:none}
+.fatos{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;margin-top:1.6rem;font-weight:700;opacity:.92}
+.fatos li{display:flex;align-items:center;gap:.4rem}
+.fatos .ico{color:var(--manteiga);width:1.1em;height:1.1em}
+
+/* palco: TV + celular (ilustração em HTML/CSS) */
+.palco{position:relative;padding:0 0 3.5rem}
+.tv{background:var(--tinta);border-radius:1.2rem;padding:.7rem;box-shadow:0 1.2rem 0 -.2rem rgba(16,18,54,.35)}
+.tv-tela{background:var(--fundo-2);border-radius:.8rem;padding:clamp(1rem,2.4vw,1.8rem);display:grid;grid-template-columns:1fr auto;gap:1rem 1.4rem;align-items:center;aspect-ratio:16/10;container-type:inline-size}
+.tv-tela .codigo .letra{font-size:clamp(2rem,9cqw,4rem)}
+.tv-tela h3{font-size:clamp(.8rem,3.2cqw,1.1rem);font-weight:700;opacity:.85;margin-bottom:.4rem}
+.tv-qr{background:var(--papel);border-radius:.6rem;padding:.45rem;width:clamp(4.5rem,26cqw,9rem)}
+.tv-qr svg{display:block;width:100%;height:auto}
+.tv-qr svg path{fill:var(--tinta)}
+.tv-nomes{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.4rem}
+.tv-nomes li{display:flex;align-items:center;gap:.4rem;background:var(--papel);color:var(--tinta);border-radius:2rem;padding:.15rem .7rem .15rem .2rem;font-weight:700;font-size:clamp(.65rem,2.6cqw,.95rem)}
+.tv-nomes .avatar{width:1.5em;height:1.5em;font-size:.85em}
+.fone{position:absolute;right:-.5rem;bottom:0;width:clamp(6.5rem,17vw,9.5rem);background:var(--tinta);border-radius:1.3rem;padding:.45rem;box-shadow:0 .8rem 2rem rgba(0,0,0,.3);transform:rotate(4deg)}
+.fone-tela{background:var(--cobalto);border-radius:1rem;padding:.8rem .6rem;display:flex;flex-direction:column;gap:.45rem;font-size:clamp(.6rem,1.4vw,.8rem);font-weight:700;min-height:11rem;justify-content:center;text-align:center}
+.fone-tela .avatar{margin:0 auto;width:2rem;height:2rem}
+.fone-tela .vip{align-self:center}
+.fone-btn{background:var(--manteiga);color:var(--tinta);border-radius:.5rem;padding:.4rem;font-weight:800}
+
+/* como funciona */
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.5rem,4vw,3rem);counter-reset:p}
+.passos li{position:relative;padding-top:4rem}
+.passos li::before{counter-increment:p;content:counter(p);position:absolute;top:0;left:0;display:grid;place-items:center;width:3rem;height:3rem;border-radius:50%;background:var(--manteiga);color:var(--tinta);font-weight:800;font-size:1.4rem}
+.passos li::after{content:"";position:absolute;top:1.5rem;left:3.6rem;right:-1.5rem;height:2px;background:var(--linha)}
+.passos li:last-child::after{display:none}
+.passos h3{font-size:1.3rem;font-weight:800;margin-bottom:.3rem;display:flex;align-items:center;gap:.5rem}
+.passos p{opacity:.9}
+
+/* jogos */
+.jogos-lista{display:grid;grid-template-columns:repeat(2,1fr);gap:0 clamp(1.5rem,5vw,4rem)}
+.jogo-item{display:flex;gap:1rem;align-items:flex-start;padding:1.2rem 0;border-top:1px solid var(--linha)}
+.jogo-item h3{font-size:1.25rem;font-weight:800;line-height:1.2}
+.jogo-item p{opacity:.9;margin-top:.15rem}
+.jogo-item .chip{font-size:.8rem}
+.jogo-acoes{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-top:.6rem}
+
+/* faq */
+.faq{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem clamp(1.5rem,5vw,4rem)}
+.faq h3{font-size:1.1rem;font-weight:800;margin-bottom:.2rem}
+.faq p{opacity:.9}
+
+.cta-final{background:var(--manteiga);color:var(--tinta);border-radius:var(--r-l);padding:clamp(1.8rem,5vw,3.5rem);display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;justify-content:space-between}
+.cta-final h2{margin:0;max-width:20ch}
+.cta-final .btn{background:var(--tinta);color:var(--papel);box-shadow:none}
+.rodape{max-width:78rem;margin:0 auto;padding:2rem var(--pad) 3rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;opacity:.85;font-size:.95rem}
+
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .palco{max-width:32rem}
+  .passos{grid-template-columns:1fr}
+  .passos li::after{display:none}
+  .jogos-lista,.faq{grid-template-columns:1fr}
+  .topo nav a:not(.btn){display:none}
+}
+@media (max-width:480px){.entrar-inline{width:100%}.entrar-inline input{flex:1;width:auto}}
