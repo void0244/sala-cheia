@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: sala-cheia
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node local/servidor.mjs
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
