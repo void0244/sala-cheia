@@ -1,0 +1,21 @@
+// [país, capital, continente]. Países de capital indiscutível; nomes conferidos com a lista do GitHub fserb/pt-br (MIT).
+export const PAISES: [string, string, string][] = [
+  ["Argentina", "Buenos Aires", "América do Sul"], ["Brasil", "Brasília", "América do Sul"], ["Chile", "Santiago", "América do Sul"], ["Colômbia", "Bogotá", "América do Sul"],
+  ["Equador", "Quito", "América do Sul"], ["Paraguai", "Assunção", "América do Sul"], ["Peru", "Lima", "América do Sul"], ["Uruguai", "Montevidéu", "América do Sul"], ["Venezuela", "Caracas", "América do Sul"],
+  ["Canadá", "Ottawa", "América do Norte"], ["Estados Unidos", "Washington, D.C.", "América do Norte"], ["México", "Cidade do México", "América do Norte"],
+  ["Cuba", "Havana", "América Central"], ["Costa Rica", "San José", "América Central"], ["Panamá", "Cidade do Panamá", "América Central"], ["Jamaica", "Kingston", "América Central"], ["Haiti", "Porto Príncipe", "América Central"], ["Guatemala", "Cidade da Guatemala", "América Central"], ["Honduras", "Tegucigalpa", "América Central"], ["Nicarágua", "Manágua", "América Central"],
+  ["Alemanha", "Berlim", "Europa"], ["França", "Paris", "Europa"], ["Itália", "Roma", "Europa"], ["Espanha", "Madri", "Europa"], ["Portugal", "Lisboa", "Europa"], ["Reino Unido", "Londres", "Europa"], ["Irlanda", "Dublin", "Europa"], ["Bélgica", "Bruxelas", "Europa"], ["Suíça", "Berna", "Europa"], ["Áustria", "Viena", "Europa"],
+  ["Grécia", "Atenas", "Europa"], ["Suécia", "Estocolmo", "Europa"], ["Noruega", "Oslo", "Europa"], ["Dinamarca", "Copenhague", "Europa"], ["Finlândia", "Helsinque", "Europa"], ["Polônia", "Varsóvia", "Europa"], ["Hungria", "Budapeste", "Europa"], ["Rússia", "Moscou", "Europa"], ["Romênia", "Bucareste", "Europa"], ["Croácia", "Zagreb", "Europa"], ["Islândia", "Reykjavik", "Europa"],
+  ["China", "Pequim", "Ásia"], ["Japão", "Tóquio", "Ásia"], ["Coreia do Sul", "Seul", "Ásia"], ["Índia", "Nova Délhi", "Ásia"], ["Tailândia", "Bangcoc", "Ásia"], ["Vietnã", "Hanói", "Ásia"], ["Indonésia", "Jacarta", "Ásia"], ["Filipinas", "Manila", "Ásia"], ["Paquistão", "Islamabad", "Ásia"], ["Irã", "Teerã", "Ásia"], ["Iraque", "Bagdá", "Ásia"], ["Arábia Saudita", "Riade", "Ásia"], ["Nepal", "Catmandu", "Ásia"], ["Líbano", "Beirute", "Ásia"], ["Mongólia", "Ulan Bator", "Ásia"],
+  ["Egito", "Cairo", "África"], ["Nigéria", "Abuja", "África"], ["Quênia", "Nairóbi", "África"], ["Etiópia", "Adis Abeba", "África"], ["Marrocos", "Rabat", "África"], ["Argélia", "Argel", "África"], ["Gana", "Acra", "África"], ["Senegal", "Dacar", "África"], ["Angola", "Luanda", "África"], ["Moçambique", "Maputo", "África"], ["Cabo Verde", "Praia", "África"], ["Tanzânia", "Dodoma", "África"], ["Zimbábue", "Harare", "África"], ["Namíbia", "Windhoek", "África"],
+  ["Austrália", "Camberra", "Oceania"], ["Nova Zelândia", "Wellington", "Oceania"], ["Fiji", "Suva", "Oceania"],
+];
+export const ESTADOS: [string, string][] = [
+  ["Acre", "Rio Branco"], ["Alagoas", "Maceió"], ["Amapá", "Macapá"], ["Amazonas", "Manaus"], ["Bahia", "Salvador"], ["Ceará", "Fortaleza"], ["Espírito Santo", "Vitória"], ["Goiás", "Goiânia"], ["Maranhão", "São Luís"],
+  ["Mato Grosso", "Cuiabá"], ["Mato Grosso do Sul", "Campo Grande"], ["Minas Gerais", "Belo Horizonte"], ["Pará", "Belém"], ["Paraíba", "João Pessoa"], ["Paraná", "Curitiba"], ["Pernambuco", "Recife"], ["Piauí", "Teresina"],
+  ["Rio de Janeiro", "Rio de Janeiro"], ["Rio Grande do Norte", "Natal"], ["Rio Grande do Sul", "Porto Alegre"], ["Rondônia", "Porto Velho"], ["Roraima", "Boa Vista"], ["Santa Catarina", "Florianópolis"], ["São Paulo", "São Paulo"], ["Sergipe", "Aracaju"], ["Tocantins", "Palmas"],
+];
+export const ELEMENTOS: [string, string][] = [
+  ["H", "Hidrogênio"], ["He", "Hélio"], ["Li", "Lítio"], ["C", "Carbono"], ["N", "Nitrogênio"], ["O", "Oxigênio"], ["F", "Flúor"], ["Ne", "Neônio"], ["Na", "Sódio"], ["Mg", "Magnésio"], ["Al", "Alumínio"], ["Si", "Silício"],
+  ["P", "Fósforo"], ["S", "Enxofre"], ["Cl", "Cloro"], ["K", "Potássio"], ["Ca", "Cálcio"], ["Fe", "Ferro"], ["Cu", "Cobre"], ["Zn", "Zinco"], ["Ag", "Prata"], ["Sn", "Estanho"], ["Au", "Ouro"], ["Hg", "Mercúrio"], ["Pb", "Chumbo"], ["U", "Urânio"], ["I", "Iodo"], ["Br", "Bromo"], ["Ti", "Titânio"], ["Ni", "Níquel"],
+];
