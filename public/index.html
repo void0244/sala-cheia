@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#2530e8">
+<title>Sala Cheia: jogos de festa para a turma toda</title>
+<meta name="description" content="Jogos de festa para 3 a 20 pessoas. Abra no computador ou na TV, escaneie o QR code e use o celular como controle. Sem instalar nada e sem criar conta.">
+<meta property="og:title" content="Sala Cheia: jogos de festa para a turma toda">
+<meta property="og:description" content="O celular é o controle. De 3 a 20 pessoas, direto no navegador.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/home.css">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="/"><svg class="ico" aria-hidden="true"><use href="/icons.svg#logo"></use></svg>Sala Cheia</a>
+  <nav aria-label="Principal">
+    <a href="#como">Como funciona</a>
+    <a href="#jogos">Jogos</a>
+    <a class="btn sec mini" href="/j">Entrar com código</a>
+  </nav>
+</header>
+
+<main>
+  <section class="bloco hero">
+    <div>
+      <h1>Jogos de festa para a turma toda. <em>O celular é o controle.</em></h1>
+      <p class="lead">Abra no computador ou na TV, escaneie o QR code e joguem juntos. Funciona com 3 a 20 pessoas, direto no navegador.</p>
+      <div class="hero-acoes">
+        <a class="btn lg" href="/sala"><svg class="ico" aria-hidden="true"><use href="/icons.svg#plus"></use></svg>Criar sala</a>
+        <form class="entrar-inline" id="f-codigo" autocomplete="off">
+          <label class="sr" for="codigo">Código da sala</label>
+          <input id="codigo" maxlength="4" placeholder="Código" autocapitalize="characters" spellcheck="false" inputmode="text">
+          <button class="btn sec lg" type="submit">Entrar</button>
+        </form>
+      </div>
+      <ul class="fatos">
+        <li><svg class="ico" aria-hidden="true"><use href="/icons.svg#check"></use></svg>Sem instalar nada</li>
+        <li><svg class="ico" aria-hidden="true"><use href="/icons.svg#check"></use></svg>Sem criar conta</li>
+        <li><svg class="ico" aria-hidden="true"><use href="/icons.svg#check"></use></svg>11 jogos</li>
+      </ul>
+    </div>
+
+    <div class="palco" aria-hidden="true">
+      <div class="tv"><div class="tv-tela">
+        <div><h3>Entre pelo celular</h3><div class="codigo" id="demo-codigo"></div></div>
+        <div class="tv-qr" id="demo-qr"></div>
+        <ul class="tv-nomes">
+          <li><span class="avatar"><svg viewBox="0 0 64 64"><use href="/avatares.svg#a0"></use></svg></span>Ana</li><li><span class="avatar"><svg viewBox="0 0 64 64"><use href="/avatares.svg#a1"></use></svg></span>Beto</li><li><span class="avatar"><svg viewBox="0 0 64 64"><use href="/avatares.svg#a2"></use></svg></span>Carla</li><li><span class="avatar"><svg viewBox="0 0 64 64"><use href="/avatares.svg#a3"></use></svg></span>Dani</li><li><span class="avatar"><svg viewBox="0 0 64 64"><use href="/avatares.svg#a9"></use></svg></span>Edu</li><li><span class="avatar"><svg viewBox="0 0 64 64"><use href="/avatares.svg#a5"></use></svg></span>Fê</li>
+        </ul>
+      </div></div>
+      <div class="fone"><div class="fone-tela"><span class="avatar"><svg viewBox="0 0 64 64"><use href="/avatares.svg#a2"></use></svg></span>Carla<span class="vip">VIP</span><div class="fone-btn">Escolher jogo</div></div></div>
+    </div>
+  </section>
+
+  <section class="bloco" id="como">
+    <h2>Pronto em 30 segundos</h2>
+    <p class="sub">Uma pessoa cria a sala. O resto só precisa do celular.</p>
+    <ol class="passos">
+      <li><h3><svg class="ico" aria-hidden="true"><use href="/icons.svg#tv"></use></svg>Crie a sala</h3><p>Abra o Sala Cheia no computador ou na TV e toque em Criar sala. Um código de 4 letras aparece na tela.</p></li>
+      <li><h3><svg class="ico" aria-hidden="true"><use href="/icons.svg#qr"></use></svg>Escaneie o QR</h3><p>Cada pessoa aponta a câmera do celular para o QR code, escolhe um apelido e entra. Ninguém baixa nada.</p></li>
+      <li><h3><svg class="ico" aria-hidden="true"><use href="/icons.svg#play"></use></svg>Escolham um jogo</h3><p>O primeiro a entrar vira o VIP e escolhe o jogo no próprio celular. É só jogar.</p></li>
+    </ol>
+  </section>
+
+  <section class="bloco" id="jogos">
+    <h2>Onze jogos para começar</h2>
+    <p class="sub">Escolha um jogo para já criar a sala com ele, ou crie a sala e decida na hora.</p>
+    <ul class="jogos-lista" id="lista-jogos"></ul>
+  </section>
+
+  <section class="bloco" id="duvidas">
+    <h2>Perguntas rápidas</h2>
+    <div class="faq">
+      <div><h3>Precisa instalar alguma coisa?</h3><p>Não. Tudo roda no navegador, no computador e no celular.</p></div>
+      <div><h3>Quantas pessoas podem jogar?</h3><p>De 3 a 20 por sala. Alguns jogos pedem 4 ou mais, e o menu avisa quais.</p></div>
+      <div><h3>Todo mundo precisa estar no mesmo Wi‑Fi?</h3><p>Não. Basta cada pessoa ter internet, no Wi‑Fi ou nos dados do celular.</p></div>
+      <div><h3>E se o celular bloquear a tela?</h3><p>A sala guarda o seu lugar. Ao voltar, você entra de novo sozinho, no ponto em que estava.</p></div>
+    </div>
+  </section>
+
+  <section class="bloco">
+    <div class="cta-final">
+      <h2>Chame a turma e comece agora.</h2>
+      <a class="btn lg" href="/sala">Criar sala</a>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape"><span>Sala Cheia: jogos de festa no navegador.</span><a href="#top">Voltar ao topo</a></footer>
+<noscript><p style="padding:1rem;text-align:center">O Sala Cheia precisa de JavaScript para funcionar.</p></noscript>
+<script src="/vendor/qrcode.js"></script>
+<script type="module" src="/home.js"></script>
+</body>
+</html>

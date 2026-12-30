@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#2530e8">
+<title>Sala | Sala Cheia</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/sala.css">
+</head>
+<body class="sala-pg">
+<header class="topo-sala">
+  <a class="marca" href="/" aria-label="Sala Cheia, página inicial"><svg class="ico" aria-hidden="true"><use href="/icons.svg#logo"></use></svg>Sala Cheia</a>
+  <div class="ferramentas">
+    <div class="ctl-jogo" id="ctl-jogo" hidden>
+      <button class="btn mini sec" id="ctl-pausa">Pausar</button>
+      <button class="btn mini sec" id="ctl-pular">Pular etapa</button>
+      <button class="btn mini sec" id="ctl-mais">+15 s</button>
+      <button class="btn mini sec" id="ctl-voltar">Encerrar</button>
+    </div>
+    <span class="chip" id="chip-sala"></span>
+    <button class="iconbtn" id="b-som" aria-label="Ligar som" title="Som"><svg class="ico" aria-hidden="true"><use href="/icons.svg#som-off"></use></svg></button>
+    <button class="iconbtn" id="b-tela" aria-label="Tela cheia" title="Tela cheia"><svg class="ico" aria-hidden="true"><use href="/icons.svg#tela-cheia"></use></svg></button>
+      </div>
+</header>
+
+<main class="sala" id="tela">
+  <section class="convite">
+    <h1>Entre pelo celular</h1>
+    <div class="codigo" id="codigo" role="img" aria-label="Código da sala"></div>
+    <button class="btn sec mini" id="b-novo-codigo">Gerar outro código</button>
+    <div class="qr-cartao"><div class="qr" id="qr" role="img" aria-label="QR code para entrar na sala"></div></div>
+    <p class="sem-qr">Aponte a câmera para o QR code, ou abra <b id="host"></b> e digite o código.</p>
+  </section>
+  <section class="escolha" id="escolha" aria-label="Escolha do jogo">
+    <h2>Escolha o jogo</h2>
+    <div class="escolha-lista" id="escolha-lista" role="radiogroup" aria-label="Jogos"></div>
+    <div class="escolha-opcoes">
+      <div class="ajustes-jogo" id="ajustes-jogo"></div>
+      <div class="opcao"><span id="rot-tempo">Tempo</span><div class="segmentado" id="seg-tempo" role="radiogroup" aria-labelledby="rot-tempo"></div></div>
+      <div class="opcao"><span>Bots</span><div class="stepper"><button type="button" id="bot-menos" aria-label="Menos um bot">−</button><b id="bot-n">0</b><button type="button" id="bot-mais" aria-label="Mais um bot">+</button></div></div>
+    </div>
+    <div class="comecar-linha">
+      <button class="btn lg" id="b-comecar" disabled>Começar</button>
+      <p class="dica" id="escolha-dica"></p>
+    </div>
+  </section>
+  <section class="mesa">
+    <div class="mesa-topo">
+      <h2 id="contagem" aria-live="polite"></h2>
+      <p class="chip ouro" id="dica-vip" hidden></p>
+    </div>
+    <ul class="crachas" id="crachas"></ul>
+    <p class="vazio-lista" id="vazio-lista">Os jogadores aparecem aqui assim que entrarem.</p>
+  </section>
+  <section class="jogo-root" id="jogo-root" hidden aria-live="polite"></section>
+</main>
+<div class="pausa-overlay" id="pausa-overlay" hidden role="alert"><div><h2>Jogo pausado</h2><p>Continue por aqui ou pelo celular do VIP.</p><button class="btn lg" id="ctl-continuar">Continuar</button></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<p class="banner" id="aviso" role="status" hidden>Reconectando…</p>
+<script src="/vendor/qrcode.js"></script>
+<script type="module" src="/sala.js"></script>
+</body>
+</html>

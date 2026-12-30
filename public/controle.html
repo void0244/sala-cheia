@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2530e8">
+<title>Entrar na sala | Sala Cheia</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/cel.css">
+</head>
+<body>
+<header class="topo-cel">
+  <a class="marca" href="/" aria-label="Sala Cheia, página inicial"><svg class="ico" aria-hidden="true"><use href="/icons.svg#logo"></use></svg>Sala Cheia</a>
+  <span class="chip" id="chip-sala" hidden></span>
+</header>
+<div class="banner" id="banner" role="status" hidden>Reconectando…</div>
+<main class="cel">
+  <form id="entrar" autocomplete="off">
+    <h1>Entrar na sala</h1>
+    <div class="codigo mini" id="codigo-vis" hidden></div>
+    <p class="erro" id="erro" role="alert" hidden></p>
+    <label class="campo" id="campo-codigo" hidden>Código da sala
+      <input class="cod" id="codigo" maxlength="4" inputmode="text" autocapitalize="characters" spellcheck="false" placeholder="ABCD">
+    </label>
+    <label class="campo">Seu apelido
+      <input id="nome" maxlength="14" enterkeyhint="go" placeholder="Como você quer aparecer na tela?" required>
+    </label>
+    <fieldset class="avatares">
+      <legend>Escolha seu boneco</legend>
+      <div class="grade-avatares" id="grade-avatares" role="radiogroup" aria-label="Bonecos"></div>
+      <button type="button" class="btn ghost mini" id="sortear">Sortear boneco</button>
+    </fieldset>
+    <button class="btn lg" id="ok" type="submit">Entrar</button>
+  </form>
+
+  <section id="sala" hidden>
+    <span class="eu" id="eu"></span>
+    <div id="lobby">
+      <div class="lobby-topo"><h2 id="titulo"></h2><span class="chip" id="contagem"></span></div>
+      <ul class="lista" id="lista"></ul>
+      <p class="dica" id="dica"></p>
+      <div class="opcoes" id="jogos"></div>
+      <div class="lider-opcoes" id="lider-opcoes" hidden>
+        <div class="opcao"><span id="rot-tempo">Tempo das rodadas</span><div class="segmentado" id="seg-tempo" role="radiogroup" aria-labelledby="rot-tempo"></div></div>
+        <div id="ajustes-cel" class="ajustes-cel"></div>
+        <div class="opcao"><span>Bots</span><div class="stepper"><button type="button" id="bot-menos" aria-label="Menos um bot">−</button><b id="bot-n">0</b><button type="button" id="bot-mais" aria-label="Mais um bot">+</button></div></div>
+        <p class="dica">Se faltar gente para o jogo, os bots completam a sala sozinhos.</p>
+      </div>
+      <button class="btn ghost" id="sair">Sair da sala</button>
+    </div>
+    <p class="pausa-aviso" id="pausa-aviso" role="status" hidden>Jogo pausado</p>
+    <div id="jogo" hidden aria-live="polite"></div>
+    <div class="controles-jogo" id="controles-jogo" hidden>
+      <button class="btn mini sec" id="ctl-pausa">Pausar</button>
+      <button class="btn mini sec" id="ctl-pular">Pular etapa</button>
+      <button class="btn mini sec" id="ctl-mais">+15 s</button>
+    </div>
+    <button class="btn sec" id="encerrar" hidden></button>
+  </section>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:1rem;text-align:center">O Sala Cheia precisa de JavaScript para funcionar.</p></noscript>
+<script type="module" src="/controle.js"></script>
+</body>
+</html>
